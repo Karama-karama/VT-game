@@ -1,4 +1,4 @@
-import type { Game, Status } from "./state";
+import type { Game, Status } from "@vt/game";
 
 const GAME_KEY = "vt:v1:game";   // v1 → a future format change won't crash old saves
 const STATS_KEY = "vt:v1:stats";

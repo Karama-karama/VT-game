@@ -5,7 +5,7 @@ import { ProgressBar } from "./ProgressBar";
 import { CardBoardWrapper } from "./reusables/CardBoardWrapper";
 import { DigitInput } from "./reusables/DigitInput";
 import { Button } from "./reusables/Button";
-import { CODE_LENGTH, sanitizeGuess } from "@/app/lib/game/logic";
+import { CODE_LENGTH, sanitizeGuess } from "@vt/game";
 
 // interface GuessPanelProps {
 //   digits: string[];   // one entry per cell, "" when empty
