@@ -6,7 +6,7 @@ import { RotateCcw } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { PlayingView } from "@/app/components/PlayingView";
 
-import {MAX_TRIES, validateGuess } from "@/app/lib/game/logic";
+import {MAX_TRIES, validateGuess } from "@vt/game";
 import { useGame } from "@/app/lib/game/use-game"
 import { Modal } from "@/app/components/reusables/Modal";
 

@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useReducer } from "react";
 import { newGame } from "./session";
-import { gameReducer, type Game, type GameAction } from "./state";
+import { gameReducer, type Game, type GameAction } from "@vt/game";
 import { loadGame, recordResult, saveGame } from "./storage";
 import { track } from "@vercel/analytics";
 
