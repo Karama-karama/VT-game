@@ -1,5 +1,5 @@
-import { generateSecret } from "./logic";
-import { createGame, type Game } from "./state";
+import { generateSecret } from "@vt/game";
+import { createGame, type Game } from "@vt/game";
 import { loadGame, saveGame } from "./storage";
 
 export function newGame(): Game {
